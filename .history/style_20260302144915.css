@@ -1,0 +1,107 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+  text-decoration: none;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: hsl(216, 12%, 8%);
+  height: 100vh;
+  z-index: -1;
+  font-family: "Red Hat Text", sans-serif;
+  line-height: 1.6;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  /* text-align: center; */
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  background-color: hsl(213, 19%, 18%);
+  z-index: 1;
+  width: 34rem;
+  height: 35rem;
+  border-radius: 2rem;
+  gap: 1rem;
+}
+.h1-heading {
+  color: hsl(0, 100%, 100%);
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+.rating-msg {
+  color: hsl(217, 12%, 63%);
+  font-size: 1.3rem;
+  font-weight: 500;
+  width: 28rem;
+}
+.rating-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.rating-btn {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  color: hsl(217, 12%, 63%);
+  font-size: 1.3rem;
+  font-weight: 500;
+  padding: 1.5rem;
+  background-color: hsl(216, 12%, 8%);
+  border-radius: 50%;
+  width: 5rem;
+  text-align: center;
+}
+.submit-btn {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(216, 12%, 8%);
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-top: auto;
+  letter-spacing: 0.1rem;
+  border-radius: 15rem;
+  padding: 1rem 3rem;
+  margin-top: 1rem;
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}

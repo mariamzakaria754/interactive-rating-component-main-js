@@ -1,0 +1,206 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+  text-decoration: none;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: hsl(216, 12%, 8%);
+  /* height: 100vh;
+   */
+  min-height: 100vh;
+  font-family: "Red Hat Text", sans-serif;
+  line-height: 1.6;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  margin: auto 0;
+
+  justify-content: center;
+  padding: 3rem 2rem;
+  background-color: hsl(213, 19%, 18%);
+  /* z-index: 1; */
+  width: 30rem;
+  height: auto;
+  border-radius: 2rem;
+  gap: 0.5rem;
+}
+@media (max-width: 768px) {
+  .card {
+    width: 95%;
+    padding: 2rem;
+  }
+}
+
+.star-circle {
+  width: 4.5rem;
+  height: 4.5rem;
+  padding: 1rem;
+  background-color: #2e3944;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 2rem;
+}
+@media (max-width: 768px) {
+  .star-circle {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+}
+
+.star-img {
+  width: 1.5rem;
+}
+
+.h1-heading {
+  color: hsl(0, 100%, 100%);
+  font-size: 2rem;
+  font-weight: 500;
+}
+.rating-msg {
+  color: hsl(217, 12%, 63%);
+  font-size: 1.2rem;
+  font-weight: 500;
+  max-width: 25rem;
+}
+.rating {
+  display: flex;
+  justify-content: space-between;
+
+  margin: 2rem 0;
+}
+.rating-btn {
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: hsl(217, 12%, 63%);
+  cursor: pointer;
+  font-weight: 700;
+  padding: 1.2rem;
+  background-color: #2e3944;
+  border-radius: 50%;
+  width: 4.5rem;
+  text-align: center;
+  border: none;
+  transition: 0.2s ease;
+}
+@media (max-width: 768px) {
+  .rating-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 0.2rem;
+
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 1rem;
+    padding: 1.1rem;
+    width: 3.5rem;
+  }
+}
+.rating-btn:hover {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(213, 19%, 18%);
+}
+.rating-btn.active {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(213, 19%, 18%);
+}
+
+.submit-btn {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(216, 12%, 8%);
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 1.2rem;
+  width: 100%;
+  cursor: pointer;
+  letter-spacing: 0.1rem;
+  border-radius: 2rem;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  border: none;
+}
+.submit-btn:active {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(213, 19%, 18%);
+}
+
+.thank-you-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.thank-you-img {
+  width: 14rem;
+  margin: 2rem 0;
+
+  justify-content: center;
+}
+.selected-rating {
+  color: hsl(25, 97%, 53%);
+  background-color: #2e3944;
+  font-size: 1rem;
+  padding: 0.5rem 2rem;
+  border-radius: 2rem;
+  margin-bottom: 1rem;
+  /* margin: 15px auto;
+  display: inline-block; */
+}
+
+.thank-you-msg {
+  color: hsl(217, 12%, 63%);
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  max-width: 25rem;
+}
+.hidden {
+  display: none;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}

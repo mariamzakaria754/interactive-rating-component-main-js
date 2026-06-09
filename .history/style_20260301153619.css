@@ -1,0 +1,69 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+  text-decoration: none;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: hsl(216, 12%, 8%);
+  height: 100vh;
+  z-index: -1;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color: hsl(213, 19%, 18%);
+  z-index: 1;
+  width: 50rem;
+  height: 30rem;
+}
+.h1-heading {
+  color: hsl(0, 100%, 100%);
+  font-size: 2.5rem;
+}
+.rating-msg {
+  color: hsl(217, 12%, 63%);
+  font-size: 1rem;
+  font-weight: 5600;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
